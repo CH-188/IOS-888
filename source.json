@@ -1,0 +1,22 @@
+{
+  "apps": [
+    {
+      "build": 8,
+      "bundleIdentifier": "wow.caicai.coda",
+      "downloadURL": "https://github.com/Wow-CaiCai/Coda/releases/download/v0.1.4/Coda-iOS-0.1.4.ipa",
+      "isLanZouCloud": "0",
+      "lock": "0",
+      "minimumOSVersion": "16.0",
+      "name": "Coda",
+      "sha256": "7218b79772f3c8474c34ac17c5b480c6b1324805902cb843d5d1eda3b4cf7d6f",
+      "size": "8940737",
+      "type": "1",
+      "version": "0.1.4",
+      "versionDate": "2026-11-29T19:36:07Z",
+      "versionDescription": "中文音乐播放器，支持网易云、QQ、酷狗、汽水、波点登录，设置里可导入自定义音源。"
+    }
+  ],
+  "identifier": "com.zengwenzhi.source",
+  "name": "我的软件源",
+  "sourceURL": "https://raw.githubusercontent.com/你的用户名/你的仓库/main/source.json"
+}
