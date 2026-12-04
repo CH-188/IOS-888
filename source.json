@@ -31,6 +31,38 @@
       "version": "1.1.0",
       "versionDate": "2026-12-04T06:00:54Z",
       "versionDescription": "DeepSeek Harness 手机客户端，在手机上本地运行 DSH 编程助手，需要自己的 DeepSeek API Key。"
+    },
+    {
+      "build": 177,
+      "bundleIdentifier": "com.qingsign.app",
+      "downloadURL": "https://github.com/CH-188/IOS-888/releases/download/flashsign-1.6.0/FlashSign-1.6.0-unsigned.ipa",
+      "iconURL": "https://raw.githubusercontent.com/CH-188/IOS-888/main/flashsign-icon.png",
+      "isLanZouCloud": "0",
+      "lock": "0",
+      "minimumOSVersion": "15.0",
+      "name": "闪签",
+      "sha256": "f1fb18fc0dce34a6dad78b8af77bdc42ecebe1d35c391916ee03994e3f620fcb",
+      "size": "19800021",
+      "type": "1",
+      "version": "1.6.0",
+      "versionDate": "2026-12-04T08:42:00Z",
+      "versionDescription": "iOS 签名工具，在手机上签名安装 IPA，支持导入 p12 证书。"
+    },
+    {
+      "build": 8,
+      "bundleIdentifier": "dev.reloc.ios",
+      "downloadURL": "https://github.com/CH-188/IOS-888/releases/download/reloc-1.0.7/Reloc-1.0.7.ipa",
+      "iconURL": "https://raw.githubusercontent.com/CH-188/IOS-888/main/reloc-icon.png",
+      "isLanZouCloud": "0",
+      "lock": "0",
+      "minimumOSVersion": "16.0",
+      "name": "Reloc",
+      "sha256": "8282897c8a3053e326fb21c1cf577fd6463b49a71abd6b1bea8676b38f2aa775",
+      "size": "4749498",
+      "type": "1",
+      "version": "1.0.7",
+      "versionDate": "2026-12-04T08:43:00Z",
+      "versionDescription": "虚拟定位工具。"
     }
   ],
   "identifier": "com.happy.source",
