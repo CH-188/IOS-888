@@ -14,6 +14,21 @@
       "version": "0.1.4",
       "versionDate": "2026-11-29T19:36:07Z",
       "versionDescription": "中文音乐播放器，支持网易云、QQ、酷狗、汽水、波点登录，设置里可导入自定义音源。"
+    },
+    {
+      "build": 1,
+      "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
+      "downloadURL": "https://github.com/CH-188/IOS-888/releases/download/1.0/dsh-go-ios.ipa",
+      "isLanZouCloud": "0",
+      "lock": "0",
+      "minimumOSVersion": "15.0",
+      "name": "DSH Go",
+      "sha256": "1959689831f138b1c7bd1289e368c83608beed99215435fa5be5425666603611",
+      "size": "123421588",
+      "type": "1",
+      "version": "1.1.0",
+      "versionDate": "2026-12-04T06:00:54Z",
+      "versionDescription": "DeepSeek Harness 手机客户端，在手机上本地运行 DSH 编程助手，需要自己的 DeepSeek API Key。"
     }
   ],
   "identifier": "com.happy.source",
