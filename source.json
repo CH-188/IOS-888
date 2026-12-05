@@ -73,11 +73,11 @@
       "lock": "0",
       "minimumOSVersion": "10.0",
       "name": "开心消消乐",
-      "sha256": "e6c0d776c0052cb6c903fc27970584322a454b36d49d2dad642ff2b830118ad4",
-      "size": "383211590",
+      "sha256": "cd333e53deb1e22272788ee35943bcf7125c72d96b1ed51bdac9fccacd84f51c",
+      "size": "383211583",
       "type": "1",
       "version": "1.163.235",
-      "versionDate": "2026-12-05T12:46:13Z",
+      "versionDate": "2026-12-05T13:54:43Z",
       "versionDescription": "开心消消乐。"
     }
   ],
