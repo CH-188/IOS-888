@@ -63,6 +63,22 @@
       "version": "1.0.7",
       "versionDate": "2026-12-04T08:43:00Z",
       "versionDescription": "虚拟定位工具。"
+    },
+    {
+      "build": "1.163.235",
+      "bundleIdentifier": "com.happyelements.1OSAnimal",
+      "downloadURL": "https://github.com/CH-188/IOS-888/releases/download/v1.163.235/default.ipa",
+      "iconURL": "https://raw.githubusercontent.com/CH-188/IOS-888/main/xxle-icon.png",
+      "isLanZouCloud": "0",
+      "lock": "0",
+      "minimumOSVersion": "10.0",
+      "name": "开心消消乐",
+      "sha256": "e6c0d776c0052cb6c903fc27970584322a454b36d49d2dad642ff2b830118ad4",
+      "size": "383211590",
+      "type": "1",
+      "version": "1.163.235",
+      "versionDate": "2026-12-05T12:46:13Z",
+      "versionDescription": "开心消消乐 v1.163.235 去弹窗版，已去除验证弹窗。"
     }
   ],
   "identifier": "com.happy.source",
