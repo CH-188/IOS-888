@@ -19,17 +19,17 @@
     {
       "build": 1,
       "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
-      "downloadURL": "https://github.com/CH-188/IOS-888/releases/download/1.0/dsh-go-ios.ipa",
+      "downloadURL": "https://github.com/CH-188/IOS-888/releases/download/1.0/dsh-go-ios-1.1.0-gate-prod.ipa",
       "iconURL": "https://raw.githubusercontent.com/CH-188/IOS-888/main/dshgo-icon.png",
       "isLanZouCloud": "0",
       "lock": "0",
       "minimumOSVersion": "15.0",
       "name": "DSH Go",
-      "sha256": "1959689831f138b1c7bd1289e368c83608beed99215435fa5be5425666603611",
-      "size": "123421588",
+      "sha256": "1951caef7bc65170293a8383eacba61ee7b19345073263066ba8b3323bec12f7",
+      "size": "127632708",
       "type": "1",
       "version": "1.1.0",
-      "versionDate": "2026-12-04T06:00:54Z",
+      "versionDate": "2026-12-06T15:22:45Z",
       "versionDescription": "DeepSeek Harness 手机客户端，在手机上本地运行 DSH 编程助手，需要自己的 DeepSeek API Key。"
     },
     {
