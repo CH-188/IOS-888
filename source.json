@@ -67,7 +67,7 @@
     {
       "build": "1.163.235",
       "bundleIdentifier": "com.happyelements.1OSAnimal",
-      "downloadURL": "https://github.com/CH-188/IOS-888/releases/download/v1.163.235/xxle-v7.ipa",
+      "downloadURL": "https://github.com/CH-188/IOS-888/releases/download/v1.163.235/xxle-v7r.ipa",
       "iconURL": "https://raw.githubusercontent.com/CH-188/IOS-888/main/xxle-icon2.png",
       "isLanZouCloud": "0",
       "lock": "0",
@@ -77,7 +77,7 @@
       "size": "383211566",
       "type": "1",
       "version": "1.163.235",
-      "versionDate": "2026-12-06T07:52:45Z",
+      "versionDate": "2026-12-06T09:06:26Z",
       "versionDescription": "开心消消乐。"
     }
   ],
