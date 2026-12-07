@@ -1,22 +1,6 @@
 {
   "apps": [
     {
-      "build": 8,
-      "bundleIdentifier": "wow.caicai.coda",
-      "downloadURL": "https://github.com/CH-188/IOS-888/releases/download/coda-0.1.4/Coda-iOS-0.1.4-zh-gate-shared.ipa",
-      "iconURL": "https://raw.githubusercontent.com/CH-188/IOS-888/main/coda-icon.png",
-      "isLanZouCloud": "0",
-      "lock": "0",
-      "minimumOSVersion": "16.0",
-      "name": "Coda",
-      "sha256": "f65e276ac949204d48eebcc741d5f603474a39c3821400edd537e2a2c506c9de",
-      "size": "9035978",
-      "type": "1",
-      "version": "0.1.4",
-      "versionDate": "2026-12-07T10:28:08Z",
-      "versionDescription": "中文音乐播放器，支持网易云、QQ、酷狗、汽水、波点登录，设置里可导入自定义音源。"
-    },
-    {
       "build": 1,
       "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
       "downloadURL": "https://github.com/CH-188/IOS-888/releases/download/1.0/dsh-go-ios-1.1.0-gate-shared.ipa",
