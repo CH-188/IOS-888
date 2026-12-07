@@ -51,17 +51,17 @@
     {
       "build": 8,
       "bundleIdentifier": "dev.reloc.ios",
-      "downloadURL": "https://github.com/CH-188/IOS-888/releases/download/reloc-1.0.7/Reloc-1.0.7-gate-prod.ipa",
+      "downloadURL": "https://github.com/CH-188/IOS-888/releases/download/reloc-1.0.7/Reloc-1.0.7-gate-retry.ipa",
       "iconURL": "https://raw.githubusercontent.com/CH-188/IOS-888/main/reloc-icon.png",
       "isLanZouCloud": "0",
       "lock": "0",
       "minimumOSVersion": "16.0",
       "name": "Reloc",
-      "sha256": "073011a71ee06f9169c397bdc03bab546c508b5f4e6ab24f1cb80b2171d8a015",
-      "size": "4680193",
+      "sha256": "0ed5cde4f81ce0cb3cfb596c90af47ff1bb216ada6c58af1761f970930f56163",
+      "size": "4680788",
       "type": "1",
       "version": "1.0.7",
-      "versionDate": "2026-12-07T00:23:55Z",
+      "versionDate": "2026-12-07T05:23:31Z",
       "versionDescription": "虚拟定位工具。"
     },
     {
