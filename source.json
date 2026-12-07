@@ -3,8 +3,8 @@
     {
       "build": 8,
       "bundleIdentifier": "wow.caicai.coda",
-      "downloadURL": "https://github.com/CH-188/IOS-888/releases/download/coda-0.1.4/Coda-iOS-0.1.4-zh-gate-shared.ipa",
-      "iconURL": "https://raw.githubusercontent.com/CH-188/IOS-888/main/coda-icon.png",
+      "downloadURL": "https://github.com/CH-188/1/releases/download/coda-0.1.4/Coda-iOS-0.1.4-zh-gate-shared.ipa",
+      "iconURL": "https://raw.githubusercontent.com/CH-188/1/main/coda-icon.png",
       "isLanZouCloud": "0",
       "lock": "0",
       "minimumOSVersion": "16.0",
@@ -19,8 +19,8 @@
     {
       "build": 1,
       "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
-      "downloadURL": "https://github.com/CH-188/IOS-888/releases/download/1.0/dsh-go-ios-1.1.0-gate-shared.ipa",
-      "iconURL": "https://raw.githubusercontent.com/CH-188/IOS-888/main/dshgo-icon.png",
+      "downloadURL": "https://github.com/CH-188/1/releases/download/1.0/dsh-go-ios-1.1.0-gate-shared.ipa",
+      "iconURL": "https://raw.githubusercontent.com/CH-188/1/main/dshgo-icon.png",
       "isLanZouCloud": "0",
       "lock": "0",
       "minimumOSVersion": "15.0",
@@ -35,8 +35,8 @@
     {
       "build": 8,
       "bundleIdentifier": "dev.reloc.ios",
-      "downloadURL": "https://github.com/CH-188/IOS-888/releases/download/reloc-1.0.7/Reloc-1.0.7-gate-shared.ipa",
-      "iconURL": "https://raw.githubusercontent.com/CH-188/IOS-888/main/reloc-icon.png",
+      "downloadURL": "https://github.com/CH-188/1/releases/download/reloc-1.0.7/Reloc-1.0.7-gate-shared.ipa",
+      "iconURL": "https://raw.githubusercontent.com/CH-188/1/main/reloc-icon.png",
       "isLanZouCloud": "0",
       "lock": "0",
       "minimumOSVersion": "16.0",
@@ -51,8 +51,8 @@
     {
       "build": "1.163.235",
       "bundleIdentifier": "com.happyelements.1OSAnimal",
-      "downloadURL": "https://github.com/CH-188/IOS-888/releases/download/v1.163.235/xxle-v7.ipa",
-      "iconURL": "https://raw.githubusercontent.com/CH-188/IOS-888/main/xxle-icon2.png",
+      "downloadURL": "https://github.com/CH-188/1/releases/download/v1.163.235/xxle-v7.ipa",
+      "iconURL": "https://raw.githubusercontent.com/CH-188/1/main/xxle-icon2.png",
       "isLanZouCloud": "0",
       "lock": "0",
       "minimumOSVersion": "10.0",
@@ -68,6 +68,6 @@
   "identifier": "com.happy.source",
   "message": "资源来源于网络，仅用于学习交流",
   "name": "快乐源泉",
-  "sourceURL": "https://raw.githubusercontent.com/CH-188/IOS-888/main/source.json",
-  "sourceicon": "https://raw.githubusercontent.com/CH-188/IOS-888/main/image.PNG"
+  "sourceURL": "https://raw.githubusercontent.com/CH-188/1/main/source.json",
+  "sourceicon": "https://raw.githubusercontent.com/CH-188/1/main/image.PNG"
 }
