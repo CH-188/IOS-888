@@ -30,7 +30,7 @@
       "type": "1",
       "version": "1.0.7",
       "versionDate": "2026-12-07T10:28:08Z",
-      "versionDescription": "虚拟定位工具。"
+      "versionDescription": "虚拟定位工具，支持系统iOS17.0-iOS27.0+"
     }
   ],
   "identifier": "com.happy.source",
