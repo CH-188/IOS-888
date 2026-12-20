@@ -1,41 +1,56 @@
 {
-  "apps": [
-    {
-      "build": 1,
-      "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
-      "downloadURL": "https://github.com/CH-188/IOS-888/releases/download/1.0/dsh-go-ios-1.1.0-gate-shared.ipa",
-      "iconURL": "https://raw.githubusercontent.com/CH-188/IOS-888/main/dshgo-icon.png",
-      "isLanZouCloud": "0",
-      "lock": "0",
-      "minimumOSVersion": "15.0",
-      "name": "DSH Go",
-      "sha256": "68d4a7b05871d6e09f267a1820710021ffbcf8f062990cada1f4515dab1e82b9",
-      "size": "123248039",
-      "type": "1",
-      "version": "1.1.0",
-      "versionDate": "2026-12-07T10:28:08Z",
-      "versionDescription": "DeepSeek Harness 手机客户端，在手机上本地运行 DSH 编程助手，需要自己的 DeepSeek API Key。"
-    },
-    {
-      "build": 8,
-      "bundleIdentifier": "dev.reloc.ios",
-      "downloadURL": "https://github.com/CH-188/IOS-888/releases/download/reloc-1.0.7/Reloc-1.0.7-gate-shared.ipa",
-      "iconURL": "https://raw.githubusercontent.com/CH-188/IOS-888/main/reloc-icon.png",
-      "isLanZouCloud": "0",
-      "lock": "0",
-      "minimumOSVersion": "16.0",
-      "name": "Reloc",
-      "sha256": "2cab32f91131a2d198e9887bfd0e997af8ce27f091a51b5d77517e009eb6ce0d",
-      "size": "4685125",
-      "type": "1",
-      "version": "1.0.7",
-      "versionDate": "2026-12-07T10:28:08Z",
-      "versionDescription": "虚拟定位工具，支持系统iOS17.0-iOS27.0+"
-    }
-  ],
-  "identifier": "com.happy.source",
-  "message": "资源来源于网络，仅用于学习交流",
-  "name": "快乐源泉",
-  "sourceURL": "https://raw.githubusercontent.com/CH-188/IOS-888/main/source.json",
-  "sourceicon": "https://raw.githubusercontent.com/CH-188/IOS-888/main/image.PNG"
+    "apps": [
+        {
+            "build": 1,
+            "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
+            "downloadURL": "https://github.com/CH-188/IOS-888/releases/download/1.0/dsh-go-ios-1.1.0-gate-shared.ipa",
+            "iconURL": "https://raw.githubusercontent.com/CH-188/IOS-888/main/dshgo-icon.png",
+            "isLanZouCloud": "0",
+            "lock": "0",
+            "minimumOSVersion": "15.0",
+            "name": "DSH Go",
+            "sha256": "68d4a7b05871d6e09f267a1820710021ffbcf8f062990cada1f4515dab1e82b9",
+            "size": "123248039",
+            "type": "1",
+            "version": "1.1.0",
+            "versionDate": "2026-12-07T10:28:08Z",
+            "versionDescription": "DeepSeek Harness 手机客户端，在手机上本地运行 DSH 编程助手，需要自己的 DeepSeek API Key。"
+        },
+        {
+            "build": 8,
+            "bundleIdentifier": "dev.reloc.ios",
+            "downloadURL": "https://github.com/CH-188/IOS-888/releases/download/reloc-1.0.7/Reloc-1.0.7-gate-shared.ipa",
+            "iconURL": "https://raw.githubusercontent.com/CH-188/IOS-888/main/reloc-icon.png",
+            "isLanZouCloud": "0",
+            "lock": "0",
+            "minimumOSVersion": "16.0",
+            "name": "Reloc",
+            "sha256": "2cab32f91131a2d198e9887bfd0e997af8ce27f091a51b5d77517e009eb6ce0d",
+            "size": "4685125",
+            "type": "1",
+            "version": "1.0.7",
+            "versionDate": "2026-12-07T10:28:08Z",
+            "versionDescription": "虚拟定位工具，支持系统iOS17.0-iOS27.0+"
+        },
+        {
+            "build": 1,
+            "bundleIdentifier": "com.happy.liuliangka",
+            "downloadURL": "https://web.haokalingqu.com/home/671737641471e72d",
+            "iconURL": "https://raw.githubusercontent.com/CH-188/IOS-888/main/liuliangka-icon.png",
+            "isLanZouCloud": "0",
+            "lock": "0",
+            "minimumOSVersion": "15.0",
+            "name": "手机流量卡",
+            "size": "0",
+            "type": "1",
+            "version": "1.0",
+            "versionDate": "2026-12-20T14:49:00Z",
+            "versionDescription": "快乐源泉推荐：低月租大流量卡，点下载直接跳转领取页，免费领取。"
+        }
+    ],
+    "identifier": "com.happy.source",
+    "message": "资源来源于网络，仅用于学习交流",
+    "name": "快乐源泉",
+    "sourceURL": "https://raw.githubusercontent.com/CH-188/IOS-888/main/source.json",
+    "sourceicon": "https://raw.githubusercontent.com/CH-188/IOS-888/main/image.PNG"
 }
